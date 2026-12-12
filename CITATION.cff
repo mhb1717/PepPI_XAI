@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite the associated PepPI-XAI manuscript."
+title: "PepPI-XAI: Explainable Protein Language Modeling for Peptide-Protein Interaction Prediction with Sparse Concept Learning"
+type: software
+authors:
+  - given-names: "Muhammad"
+    family-names: "Hussain"
+  - given-names: "Viet Thanh"
+    family-names: "Nguyen"
+  - given-names: "Dinh Quy"
+    family-names: "Nguyen"
+  - given-names: "Iqra"
+    family-names: "Batool"
+  - given-names: "Quang Thai"
+    family-names: "Ho"
+doi: 10.5281/zenodo.25128704
+repository-code: https://github.com/mhb1717/PepPI_XAI
