@@ -13,7 +13,7 @@ PepPI-XAI incorporates concept-level and residue-level explainability to investi
 
 ## Framework Architecture
 
-![PepPI-XAI Framework](figures/PepPI_XAI_Framework.png)
+![PepPI-XAI Framework](figures/Fig0_Workflow.jpeg)
 
 **Figure 1. Overview of the PepPI-XAI computational framework.** The framework consists of four principal components:
 
